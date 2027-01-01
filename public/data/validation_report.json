@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2027-01-01T12:27:30Z",
+  "checks": {
+    "exactly_four_languages": true,
+    "no_santali_present": true,
+    "no_tiwa_duplicated_as_nihali": true,
+    "all_ids_unique_per_language": true,
+    "all_required_fields_present": true
+  },
+  "nihali_vs_tiwa_text_overlap_check": {
+    "count": 0,
+    "sample": []
+  },
+  "prototype_inspection": {
+    "source_file": "linguaroot_minified.json",
+    "zip_present": false,
+    "nihali_in_prototype": 0,
+    "santali_in_prototype": 0,
+    "tiwa_items_reused": 153,
+    "juang_items_reused": 120
+  },
+  "languages": [
+    {
+      "language_id": "nihali",
+      "language": "Nihali",
+      "tier": "primary",
+      "iso_639_3": "nll",
+      "total_items": 289,
+      "clear_items": 287,
+      "review_required_items": 2,
+      "with_english_meaning": 289,
+      "with_alt_meaning": 151,
+      "with_example_sentence": 17,
+      "duplicate_ids": 0,
+      "missing_required_fields": 0,
+      "topics": {
+        "letters_and_sounds": 19,
+        "pronouns_and_questions": 24,
+        "numbers": 16,
+        "family": 20,
+        "body_parts": 29,
+        "food_and_household": 33,
+        "nature_and_animals": 50,
+        "common_verbs": 40,
+        "adjectives_and_expressions": 30,
+        "everyday_sentences": 28
+      }
+    },
+    {
+      "language_id": "tiwa",
+      "language": "Tiwa",
+      "tier": "starter",
+      "iso_639_3": "lax",
+      "total_items": 153,
+      "clear_items": 151,
+      "review_required_items": 2,
+      "with_english_meaning": 29,
+      "with_alt_meaning": 78,
+      "with_example_sentence": 0,
+      "duplicate_ids": 0,
+      "missing_required_fields": 0,
+      "topics": {
+        "letters_and_sounds": 31,
+        "family": 4,
+        "numbers": 20,
+        "objects_and_nature": 74,
+        "basic_phrases": 24
+      }
+    },
+    {
+      "language_id": "juang",
+      "language": "Juang",
+      "tier": "starter",
+      "iso_639_3": "jun",
+      "total_items": 120,
+      "clear_items": 117,
+      "review_required_items": 3,
+      "with_english_meaning": 20,
+      "with_alt_meaning": 120,
+      "with_example_sentence": 0,
+      "duplicate_ids": 0,
+      "missing_required_fields": 0,
+      "topics": {
+        "letters_and_sounds": 27,
+        "numbers": 20,
+        "body_and_community": 11,
+        "nature_and_living": 38,
+        "objects_and_tools": 24
+      }
+    },
+    {
+      "language_id": "ahirani",
+      "language": "Ahirani",
+      "tier": "starter",
+      "iso_639_3": "ahr",
+      "total_items": 146,
+      "clear_items": 26,
+      "review_required_items": 120,
+      "with_english_meaning": 146,
+      "with_alt_meaning": 146,
+      "with_example_sentence": 0,
+      "duplicate_ids": 0,
+      "missing_required_fields": 0,
+      "topics": {
+        "adjectives_and_expressions": 36,
+        "nature_and_animals": 20,
+        "family": 12,
+        "common_verbs": 29,
+        "body_parts": 18,
+        "numbers": 11,
+        "food_and_household": 20
+      }
+    }
+  ],
+  "ahirani_source_audit": {
+    "total_source_rows_processed": 6982,
+    "batch_files": [
+      "ahirani_dictionary_part01.txt",
+      "ahirani_dictionary_part02.txt",
+      "ahirani_dictionary_part03.txt",
+      "ahirani_dictionary_part04.txt",
+      "ahirani_dictionary_part05.txt"
+    ],
+    "status_breakdown": {
+      "clear": 26,
+      "corrupted_needs_review": 5532,
+      "needs_review": 1424
+    },
+    "flag_breakdown": {
+      "macro_substitution_artifact": 4442,
+      "ascii_in_hindi": 3067,
+      "ascii_in_ahirani": 2548,
+      "broken_character_spacing": 713,
+      "cjk_encoding_garbage": 590,
+      "possible_proper_noun_or_unverified_ocr": 408,
+      "truncated_ahirani_glyph": 216,
+      "missing_ahirani": 151,
+      "duplicate_english": 22
+    },
+    "duplicate_english_keys": 10,
+    "full_audit_csv": "datasets/reports/ahirani_full_audit.csv",
+    "known_macro_substitutions_detected": {
+      "रोण": "likely corrupted र",
+      "दोन": "likely corrupted द",
+      "बिलबा": "likely corrupted बि",
+      "चारपाई": "likely corrupted च",
+      "लिक ल": "likely corrupted लि",
+      "ळेल": "likely corrupted ळ",
+      "जेर वान": "likely corrupted जीवन ('life')",
+      "ता ग": "likely corrupted ताग",
+      "म्मेल": "likely corrupted म्म",
+      "अजिम": "likely corrupted अन्"
+    }
+  },
+  "total_app_items": 708,
+  "total_clear_items": 581,
+  "total_review_required_in_app": 127
+}

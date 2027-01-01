@@ -1,0 +1,8 @@
+{
+  "name": "LinguaRoot",
+  "description": "Offline-first cultural language-learning app for Tiwa and Juang built from verified primer and linguistic datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

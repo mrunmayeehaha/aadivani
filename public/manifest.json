@@ -1,0 +1,10 @@
+{
+  "name": "LinguaRoot — Nihali, Tiwa, Juang & Ahirani",
+  "short_name": "LinguaRoot",
+  "description": "Offline-first cultural language-learning app for Nihali (primary), Tiwa, Juang, and Ahirani.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F4EF",
+  "theme_color": "#0F4C4C",
+  "icons": []
+}

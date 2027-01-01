@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://linguaroot.local/schema/dataset-v1.json",
+  "title": "LinguaRoot Common Language Dataset Schema",
+  "version": "1.0.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "language_id",
+    "language",
+    "iso_639_3",
+    "tier",
+    "source_title",
+    "stats",
+    "items"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "language_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "language": {
+      "type": "string"
+    },
+    "native_label": {
+      "type": "string"
+    },
+    "iso_639_3": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 3
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "primary",
+        "starter",
+        "expansion"
+      ]
+    },
+    "region": {
+      "type": "string"
+    },
+    "script_primary": {
+      "type": "string"
+    },
+    "alt_meaning_label": {
+      "type": "string"
+    },
+    "source_title": {
+      "type": "string"
+    },
+    "source_attribution": {
+      "type": "string"
+    },
+    "legal_notice": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "stats": {
+      "type": "object"
+    },
+    "grammar_notes": {
+      "type": "array"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "language_id",
+          "lesson_topic",
+          "item_type",
+          "primary_text",
+          "source_title",
+          "confidence_status",
+          "confidence_note"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "language_id": {
+            "type": "string"
+          },
+          "lesson_topic": {
+            "type": "string"
+          },
+          "item_type": {
+            "type": "string"
+          },
+          "primary_text": {
+            "type": "string"
+          },
+          "transliteration": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pronunciation_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "meaning_en": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "meaning_alt": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "meaning_alt_label": {
+            "type": "string"
+          },
+          "example_sentence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "example_translation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "grammar_tag": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "origin_remark": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_title": {
+            "type": "string"
+          },
+          "page_hint": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "confidence_status": {
+            "type": "string",
+            "enum": [
+              "clear",
+              "needs_review"
+            ]
+          },
+          "confidence_note": {
+            "type": "string"
+          },
+          "review_flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "raw_source": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

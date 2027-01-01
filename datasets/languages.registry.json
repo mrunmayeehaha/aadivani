@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2027-01-01T12:27:30Z",
+  "initial_scope_note": "Strictly four languages: Nihali (primary), Tiwa, Juang, Ahirani. Santali is intentionally excluded from this initial version.",
+  "languages": [
+    {
+      "id": "nihali",
+      "name": "Nihali",
+      "nativeLabel": "Nihali / Nahali",
+      "iso639_3": "nll",
+      "tier": "primary",
+      "priority": 1,
+      "regionLabel": "Buldhana district, Maharashtra",
+      "scriptSummary": "Latin phonetic (CIIL)",
+      "altScriptLabel": "Linguistic Note",
+      "datasetPath": "/data/nihali.json",
+      "csvPath": "/datasets/nihali.csv",
+      "guideName": "Nihali Study Guide",
+      "accentColor": "#0F766E",
+      "shortDescription": "Primary capstone language — India's fascinating language isolate, built from K.S. Nagaraja's CIIL monograph (Grammar, Texts & Vocabulary).",
+      "sourceAttribution": "K.S. Nagaraja, The Nihali Language (CIIL, Mysore)",
+      "stats": {
+        "total_items": 289,
+        "clear_items": 287,
+        "review_required_items": 2,
+        "topics_count": 10,
+        "grammar_notes_count": 8
+      },
+      "enabled": true,
+      "officialPortalLinks": [
+        {
+          "label": "CIIL Mysore",
+          "url": "https://www.ciil.org"
+        },
+        {
+          "label": "Endangered Languages Project",
+          "url": "https://www.endangeredlanguages.com"
+        }
+      ]
+    },
+    {
+      "id": "tiwa",
+      "name": "Tiwa",
+      "nativeLabel": "তিৱা / Tiwa (Lalung)",
+      "iso639_3": "lax",
+      "tier": "starter",
+      "priority": 2,
+      "regionLabel": "Assam & Meghalaya",
+      "scriptSummary": "Khurang Morman & Assamese",
+      "altScriptLabel": "Assamese",
+      "datasetPath": "/data/tiwa.json",
+      "csvPath": "/datasets/tiwa.csv",
+      "guideName": "Tiwa Primer Guide",
+      "accentColor": "#B45309",
+      "shortDescription": "Starter module reusing all 153 genuine Tiwa Primer entries from the uploaded LinguaRoot prototype.",
+      "sourceAttribution": "Tiwa Primer (reused from prototype)",
+      "stats": {
+        "total_items": 153,
+        "clear_items": 151,
+        "review_required_items": 2,
+        "topics_count": 5,
+        "grammar_notes_count": 2
+      },
+      "enabled": true,
+      "officialPortalLinks": [
+        {
+          "label": "CIIL Mysore",
+          "url": "https://www.ciil.org"
+        }
+      ]
+    },
+    {
+      "id": "juang",
+      "name": "Juang",
+      "nativeLabel": "ଜୁଆଙ୍ଗ / Juang",
+      "iso639_3": "jun",
+      "tier": "starter",
+      "priority": 3,
+      "regionLabel": "Keonjhar & Dhenkanal, Odisha",
+      "scriptSummary": "Odia script (CIIL–NCERT)",
+      "altScriptLabel": "Odia",
+      "datasetPath": "/data/juang.json",
+      "csvPath": "/datasets/juang.csv",
+      "guideName": "Juang Primer Guide",
+      "accentColor": "#1D4ED8",
+      "shortDescription": "Starter module reusing all 120 verified Juang Primer entries from the uploaded LinguaRoot prototype.",
+      "sourceAttribution": "CIIL–NCERT Juang Primer (2024)",
+      "stats": {
+        "total_items": 120,
+        "clear_items": 117,
+        "review_required_items": 3,
+        "topics_count": 5,
+        "grammar_notes_count": 2
+      },
+      "enabled": true,
+      "officialPortalLinks": [
+        {
+          "label": "ePathshala",
+          "url": "https://epathshala.nic.in"
+        },
+        {
+          "label": "DIKSHA",
+          "url": "https://diksha.gov.in"
+        }
+      ]
+    },
+    {
+      "id": "ahirani",
+      "name": "Ahirani",
+      "nativeLabel": "अहिराणी / Ahirani",
+      "iso639_3": "ahr",
+      "tier": "starter",
+      "priority": 4,
+      "regionLabel": "Khandesh, Maharashtra",
+      "scriptSummary": "Devanagari",
+      "altScriptLabel": "Hindi",
+      "datasetPath": "/data/ahirani.json",
+      "csvPath": "/datasets/ahirani.csv",
+      "guideName": "Ahirani Dictionary Audit",
+      "accentColor": "#BE123C",
+      "shortDescription": "Starter module audited across 6,982 dictionary rows (parts 01–05) with transparent OCR & encoding review flags.",
+      "sourceAttribution": "Uploaded Ahirani Dictionary TXT (6,982 rows audited)",
+      "stats": {
+        "total_items": 146,
+        "clear_items": 26,
+        "review_required_items": 120,
+        "topics_count": 7,
+        "grammar_notes_count": 2
+      },
+      "enabled": true,
+      "officialPortalLinks": [
+        {
+          "label": "CIIL Mysore",
+          "url": "https://www.ciil.org"
+        }
+      ]
+    }
+  ]
+}
